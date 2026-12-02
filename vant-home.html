@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="THEO VANT - Enterprise and Business Services">
+    <title>THEO VANT | THEO GROUP</title>
+    <link rel="stylesheet" href="theovant.css">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="dashboard.html" class="logo">
+        <span class="logo-icon">TV</span>
+        <span>
+            <strong>THEO VANT</strong>
+            <small>A THEO GROUP COMPANY</small>
+        </span>
+    </a>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#enquiry">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="hero">
+    <div class="hero-content">
+        <span class="tag">A THEO GROUP COMPANY</span>
+
+        <h1>
+            Building Businesses.
+            <span>Creating Opportunities.</span>
+        </h1>
+
+        <p>
+            THEO VANT is the enterprise and business services
+            division of THEO GROUP, focused on exploring business
+            opportunities, partnerships and project development.
+        </p>
+
+        <a href="#enquiry" class="primary-btn">
+            Get Started
+        </a>
+    </div>
+
+    <div class="hero-card">
+        <div class="card-logo">TV</div>
+        <h2>THEO VANT</h2>
+        <p>Enterprise & Business Services</p>
+        <div class="line"></div>
+        <span>BUILDING TOMORROW, TODAY.</span>
+    </div>
+</section>
+
+<section class="about section" id="about">
+    <span class="tag">WHO WE ARE</span>
+    <h2>About THEO VANT</h2>
+
+    <p>
+        THEO VANT is part of the THEO GROUP family.
+        Its proposed focus includes enterprise development,
+        business opportunities, partnerships and project support.
+        Services and operations are subject to development,
+        review and applicable approvals.
+    </p>
+</section>
+
+<section class="services section" id="services">
+    <span class="tag">WHAT WE EXPLORE</span>
+    <h2>Our Business Areas</h2>
+
+    <div class="service-grid">
+
+        <article class="service-card">
+            <span>01</span>
+            <h3>Business Development</h3>
+            <p>
+                Business planning, ideas and development opportunities.
+            </p>
+        </article>
+
+        <article class="service-card">
+            <span>02</span>
+            <h3>Partnerships</h3>
+            <p>
+                Potential business partnerships and collaborations.
+            </p>
+        </article>
+
+        <article class="service-card">
+            <span>03</span>
+            <h3>Project Development</h3>
+            <p>
+                Proposed projects, planning and business initiatives.
+            </p>
+        </article>
+
+        <article class="service-card">
+            <span>04</span>
+            <h3>Enterprise Support</h3>
+            <p>
+                Business enquiries and enterprise support opportunities.
+            </p>
+        </article>
+
+    </div>
+</section>
+
+<section class="enquiry section" id="enquiry">
+    <div class="enquiry-info">
+        <span class="tag">CONTACT THEO VANT</span>
+        <h2>Let's Discuss Your Business Idea.</h2>
+        <p>
+            Submit an enquiry for review by THEO VANT.
+            Submission does not guarantee a partnership or service.
+        </p>
+    </div>
+
+    <form id="enquiryForm">
+
+        <label for="full_name">Full Name</label>
+        <input type="text" id="full_name" name="full_name"
+               minlength="2" maxlength="120" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="organization">Organization</label>
+        <input type="text" id="organization" name="organization">
+
+        <label for="service_type">Enquiry Category</label>
+        <select id="service_type" name="service_type" required>
+            <option value="">Select category</option>
+            <option value="Business Development">Business Development</option>
+            <option value="Partnership Enquiry">Partnership Enquiry</option>
+            <option value="Project Enquiry">Project Enquiry</option>
+            <option value="Enterprise Support">Enterprise Support</option>
+            <option value="General Business Enquiry">General Enquiry</option>
+        </select>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject"
+               minlength="2" maxlength="180" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message" name="message"
+                  minlength="5" maxlength="5000"
+                  rows="6" required></textarea>
+
+        <button type="submit" id="submitButton">
+            Submit Enquiry
+        </button>
+
+        <p id="formMessage" role="status"></p>
+
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <h3>THEO VANT</h3>
+    <p>A THEO GROUP Company</p>
+    <p>Building Tomorrow, Today.</p>
+    <p>&copy; <span id="currentYear"></span> THEO GROUP.</p>
+</footer>
+
+<script src="theovant.js"></script>
+
+</body>
+</html>

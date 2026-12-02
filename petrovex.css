@@ -1,0 +1,505 @@
+
+/* =====================================
+   PETROVEX | THEO GROUP
+   Main Stylesheet
+===================================== */
+
+:root {
+    --primary: #092c24;
+    --secondary: #126b4c;
+    --accent: #d6a84b;
+    --background: #f5f7f5;
+    --white: #ffffff;
+    --text: #24332d;
+    --muted: #68766f;
+    --border: #e0e7e2;
+    --shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.topbar {
+    width: 100%;
+    min-height: 85px;
+    background: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    width: 48px;
+    height: 48px;
+    background: var(--accent);
+    color: var(--primary);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.brand h2 {
+    color: var(--white);
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.brand p {
+    color: #c7d8cf;
+    font-size: 11px;
+}
+
+.topbar nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.topbar nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.topbar nav a:hover {
+    color: var(--accent);
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 80px 9%;
+    color: var(--white);
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(4, 32, 25, 0.96),
+            rgba(4, 32, 25, 0.72)
+        ),
+        url("https://images.unsplash.com/photo-1516937941344-00b4e0337589")
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.tag {
+    display: inline-block;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 60px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    max-width: 580px;
+    color: #e1eae4;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: var(--accent);
+    color: var(--primary);
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   BUSINESS STATUS
+===================================== */
+
+.status-banner {
+    padding: 17px 8%;
+    background: #fff5df;
+    border-bottom: 1px solid #ead9b4;
+    color: #624c20;
+    font-size: 14px;
+}
+
+.status-banner strong {
+    margin-right: 7px;
+}
+
+/* =====================================
+   GENERAL SECTIONS
+===================================== */
+
+.section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.section-heading span {
+    color: var(--secondary);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    color: var(--primary);
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* =====================================
+   ABOUT CARDS
+===================================== */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.info-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-card h3 {
+    color: var(--secondary);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =====================================
+   SERVICES
+===================================== */
+
+.services {
+    background: #edf2ee;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 30px 22px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--accent);
+}
+
+.service-icon {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.service-card h3 {
+    color: var(--primary);
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+    flex-grow: 1;
+    margin-bottom: 22px;
+}
+
+.service-card button {
+    width: 100%;
+    padding: 12px;
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.service-card button:hover {
+    background: var(--secondary);
+}
+
+/* =====================================
+   ENQUIRY FORM
+===================================== */
+
+.request-section {
+    background: var(--white);
+}
+
+#petrovexForm {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccd7cf;
+    border-radius: 6px;
+    outline: none;
+    background: var(--white);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(18, 107, 76, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    background: var(--secondary);
+    color: var(--white);
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: var(--primary);
+}
+
+.form-message {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--secondary);
+}
+
+.notice {
+    margin-top: 18px;
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    padding: 45px 20px;
+    background: var(--primary);
+    color: var(--white);
+    text-align: center;
+}
+
+footer h3 {
+    color: var(--accent);
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    color: #c7d8cf;
+    font-size: 13px;
+    margin: 6px 0;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 1000px) {
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .topbar {
+        padding: 14px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .topbar nav {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: var(--primary);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+
+    .topbar nav.active {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .about-grid,
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #petrovexForm {
+        padding: 23px;
+    }
+
+    .status-banner {
+        padding: 15px 6%;
+    }
+
+}

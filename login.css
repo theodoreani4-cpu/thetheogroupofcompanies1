@@ -1,0 +1,261 @@
+
+/* =================================
+   THEO GROUP LOGIN PAGE
+   Corporate Navy Blue & Gold Design
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #071426, #102b49);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    color: #ffffff;
+}
+
+/* MAIN CONTAINER */
+
+.login-container {
+    width: 100%;
+    max-width: 460px;
+    text-align: center;
+}
+
+/* BRAND SECTION */
+
+.login-brand {
+    margin-bottom: 30px;
+}
+
+.brand-logo {
+    width: 75px;
+    height: 75px;
+    background: #c9a34e;
+    color: #071426;
+    border-radius: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+    font-weight: bold;
+    margin: 0 auto 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.login-brand h1 {
+    font-size: 27px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.login-brand p {
+    color: #d6bd83;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* LOGIN CARD */
+
+.login-card {
+    background: #ffffff;
+    color: #17283c;
+    padding: 38px 32px;
+    border-radius: 16px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
+    text-align: left;
+}
+
+/* LOGIN HEADING */
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-heading span {
+    color: #b18b39;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.login-heading h2 {
+    font-size: 25px;
+    margin: 12px 0;
+    color: #102b49;
+}
+
+.login-heading p {
+    color: #718096;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FORM */
+
+.form-group {
+    margin-bottom: 21px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 9px;
+    color: #24364b;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #dce2e9;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: #f9fafc;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #b18b39;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(177, 139, 57, 0.12);
+}
+
+/* LOGIN OPTIONS */
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 5px 0 25px;
+    font-size: 12px;
+}
+
+.login-options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #526174;
+}
+
+.login-options a {
+    color: #a17b2f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-options a:hover {
+    text-decoration: underline;
+}
+
+/* LOGIN BUTTON */
+
+#loginButton {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #b18b39;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#loginButton:hover {
+    background: #94702c;
+    transform: translateY(-2px);
+}
+
+#loginButton:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* STATUS MESSAGE */
+
+#loginMessage {
+    margin-top: 16px;
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.5;
+}
+
+#loginMessage.error {
+    color: #c62828;
+}
+
+#loginMessage.success {
+    color: #218838;
+}
+
+/* FOOTER LINKS */
+
+.login-footer {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+    color: #667085;
+}
+
+.login-footer p {
+    margin-bottom: 15px;
+}
+
+.login-footer a {
+    color: #a17b2f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-footer a:hover {
+    text-decoration: underline;
+}
+
+.back-home {
+    display: inline-block;
+    margin-top: 5px;
+}
+
+/* COPYRIGHT */
+
+footer {
+    margin-top: 28px;
+    color: #c4ced9;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 480px) {
+
+    .login-card {
+        padding: 30px 20px;
+    }
+
+    .login-brand h1 {
+        font-size: 23px;
+    }
+
+    .login-heading h2 {
+        font-size: 22px;
+    }
+
+    .login-options {
+        font-size: 11px;
+    }
+
+}

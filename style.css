@@ -1,0 +1,700 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #18243a;
+}
+
+#splash {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #071426, #172e50);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+#splash h1 {
+    color: #d5b66c;
+    font-size: 42px;
+    letter-spacing: 3px;
+}
+
+.version {
+    color: #c8c8c8;
+    font-size: 13px;
+}
+
+button, .btn {
+    background: #c5a45e;
+    color: #101d32;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+button:hover, .btn:hover {
+    background: #e0c37d;
+}
+
+header {
+    background: #101d32;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #d5b66c;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d5b66c;
+}
+
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #152b49;
+    margin-bottom: 25px;
+}
+
+section p {
+    max-width: 750px;
+    margin: 15px auto;
+    line-height: 1.8;
+}
+
+.hero {
+    min-height: 480px;
+    background: linear-gradient(135deg, #102443, #244a70);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero h1, .hero h2 {
+    color: #d5b66c;
+}
+
+.hero p {
+    color: white;
+}
+
+#goals {
+    background: #e9edf4;
+}
+
+#goals ul, #services ul {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+    line-height: 2.5;
+}
+
+.company-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.company-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.company-card h3 {
+    color: #b18b3f;
+    margin-bottom: 15px;
+}
+
+input {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 15px auto;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+footer {
+    background: #101d32;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    line-height: 2;
+}
+
+footer h3 {
+    color: #d5b66c;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+
+/* =================================
+   GENERAL WEBSITE SECTIONS
+================================= */
+
+.website-section {
+    padding: 90px 8%;
+    scroll-margin-top: 90px;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 45px;
+}
+
+.section-label {
+    display: inline-block;
+    color: #c49a42;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    color: #10294a;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.governance-intro,
+.careers-intro {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.governance-intro h3,
+.careers-intro h3 {
+    color: #10294a;
+    font-size: 23px;
+}
+
+.governance-intro p,
+.careers-intro p {
+    color: #64748b;
+    line-height: 1.8;
+}
+
+/* =================================
+   CORPORATE GOVERNANCE
+================================= */
+
+.governance-section {
+    background: #f5f8fc;
+}
+
+.governance-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.governance-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+.governance-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.governance-card h3 {
+    color: #10294a;
+    margin-bottom: 12px;
+}
+
+.governance-card p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.governance-card ul {
+    padding-left: 20px;
+    color: #334155;
+    line-height: 2;
+}
+
+.leadership-chart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.leadership-chart div {
+    width: 100%;
+    text-align: center;
+    padding: 12px 8px;
+    background: #edf3fa;
+    color: #10294a;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.leadership-chart span {
+    color: #c49a42;
+    font-weight: bold;
+}
+
+.governance-notice {
+    background: #fff8e8;
+    border-left: 4px solid #c49a42;
+    padding: 20px;
+    margin-top: 35px;
+    border-radius: 6px;
+}
+
+.governance-notice strong {
+    color: #10294a;
+}
+
+.governance-notice p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+/* =================================
+   CAREERS
+================================= */
+
+.careers-section {
+    background: #ffffff;
+}
+
+.careers-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.career-card {
+    padding: 30px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    background: #ffffff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.career-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.07);
+}
+
+.career-icon {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.career-card h3 {
+    color: #10294a;
+    margin-bottom: 12px;
+}
+
+.career-card p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.coming-soon {
+    display: inline-block;
+    background: #fff1d6;
+    color: #91600c;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.careers-notice {
+    text-align: center;
+    background: #f5f8fc;
+    padding: 35px;
+    margin-top: 35px;
+    border-radius: 12px;
+}
+
+.careers-notice h3 {
+    color: #10294a;
+}
+
+.careers-notice p {
+    color: #64748b;
+    line-height: 1.8;
+}
+
+/* =================================
+   CONTACT US
+================================= */
+
+.contact-section {
+    background: #f5f8fc;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 35px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.contact-information,
+.contact-form {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.contact-information h3,
+.contact-form h3 {
+    color: #10294a;
+    margin-bottom: 20px;
+}
+
+.contact-information p {
+    color: #64748b;
+    line-height: 1.8;
+}
+
+.contact-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 25px;
+}
+
+.contact-detail strong {
+    color: #10294a;
+}
+
+.contact-detail a {
+    color: #b38732;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-small-print {
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label,
+.login-form > label {
+    color: #334155;
+    font-weight: 600;
+    margin: 12px 0 8px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.login-form input[type="email"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.login-form input:focus {
+    border-color: #c49a42;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button,
+.login-form button {
+    background: #10294a;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 15px;
+    font-weight: 700;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.contact-form button:hover,
+.login-form button:hover {
+    background: #c49a42;
+}
+
+#contactStatus,
+#loginStatus {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* =================================
+   LOGIN
+================================= */
+
+.login-section {
+    background: #ffffff;
+}
+
+.login-container {
+    max-width: 480px;
+    margin: auto;
+    padding: 40px;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+}
+
+.login-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.login-heading h2 {
+    color: #10294a;
+    font-size: 30px;
+}
+
+.login-heading p {
+    color: #64748b;
+    line-height: 1.7;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+    font-size: 13px;
+}
+
+.remember-option {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #475569;
+}
+
+.login-options a,
+.register-option a {
+    color: #b38732;
+    text-decoration: none;
+}
+
+.register-option {
+    text-align: center;
+    margin-top: 20px;
+    color: #64748b;
+}
+
+.login-security-note {
+    text-align: center;
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 25px;
+    line-height: 1.7;
+}
+
+/* =================================
+   FOOTER
+================================= */
+
+.theo-footer {
+    background: #10294a;
+    color: white;
+    padding: 50px 8% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 30px;
+}
+
+.footer-content h2,
+.footer-content h3 {
+    color: #ffffff;
+}
+
+.footer-content p {
+    color: #cbd5e1;
+}
+
+.footer-content a {
+    display: block;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin: 12px 0;
+}
+
+.footer-content a:hover {
+    color: #c49a42;
+}
+
+.footer-bottom {
+    border-top: 1px solid #36506d;
+    text-align: center;
+    margin-top: 35px;
+    padding-top: 20px;
+    color: #cbd5e1;
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 850px) {
+
+    .governance-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .website-section {
+        padding: 60px 5%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .careers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .login-container {
+        padding: 25px;
+    }
+
+    .login-options {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+/* FORM OVERRIDES: prevent the original global input rule from
+   distorting the newer contact and login forms. */
+.contact-form input,
+.contact-form textarea,
+.login-form input[type="email"],
+.login-form input[type="password"] {
+    display: block;
+    max-width: none;
+    margin: 0;
+}
+
+.login-form input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+    max-width: none;
+    margin: 0;
+}
+
+.contact-form button:disabled,
+.login-form button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+#contactStatus,
+#loginStatus {
+    min-height: 1.2em;
+}

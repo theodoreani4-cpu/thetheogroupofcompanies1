@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PETROVEX | THEO GROUP</title>
+
+    <link rel="stylesheet" href="petrovex.css">
+</head>
+
+<body>
+
+    <header class="topbar">
+        <div class="brand">
+            <div class="logo">PV</div>
+            <div>
+                <h2>PETROVEX</h2>
+                <p>A THEO GROUP Company</p>
+            </div>
+        </div>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="menu-btn" id="menuBtn">☰</button>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="tag">ENERGY • PETROLEUM • INNOVATION</span>
+
+                <h1>Powering Possibilities.<br>
+                    Building Tomorrow.</h1>
+
+                <p>
+                    PETROVEX is the energy and petroleum business
+                    division of THEO GROUP, developing opportunities
+                    across the energy sector.
+                </p>
+
+                <a href="#services" class="primary-btn">
+                    Explore Services
+                </a>
+            </div>
+        </section>
+
+        <section class="status-banner">
+            <strong>Business status:</strong>
+            <span>
+                Developing operations — services and transactions
+                are subject to availability and applicable approvals.
+            </span>
+        </section>
+
+        <section class="section" id="about">
+            <div class="section-heading">
+                <span>ABOUT PETROVEX</span>
+                <h2>Energy for a Changing World</h2>
+                <p>
+                    Our ambition is to build an energy business focused
+                    on responsible operations, customer service and
+                    long-term development.
+                </p>
+            </div>
+
+            <div class="about-grid">
+                <article class="info-card">
+                    <h3>Our Vision</h3>
+                    <p>
+                        To develop a trusted and innovative energy
+                        business with opportunities for future growth.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <h3>Our Mission</h3>
+                    <p>
+                        To build responsible energy services through
+                        professionalism, innovation and customer focus.
+                    </p>
+                </article>
+
+                <article class="info-card">
+                    <h3>Our Values</h3>
+                    <p>
+                        Integrity, safety, accountability, innovation
+                        and responsible business practices.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section services" id="services">
+            <div class="section-heading">
+                <span>OUR BUSINESS AREAS</span>
+                <h2>Explore PETROVEX</h2>
+                <p>
+                    Submit an enquiry about the business areas below.
+                    An enquiry is not a confirmed order or supply agreement.
+                </p>
+            </div>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <div class="service-icon">⛽</div>
+                    <h3>Petroleum Enquiries</h3>
+                    <p>
+                        Enquiries concerning petroleum products and
+                        potential business opportunities.
+                    </p>
+                    <button onclick="selectService('Petroleum Enquiry')">
+                        Make an Enquiry
+                    </button>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Energy Solutions</h3>
+                    <p>
+                        Discuss potential energy projects, services
+                        and commercial opportunities.
+                    </p>
+                    <button onclick="selectService('Energy Solutions')">
+                        Make an Enquiry
+                    </button>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Business Supply Enquiries</h3>
+                    <p>
+                        Submit a business enquiry about potential
+                        petroleum and energy supply arrangements.
+                    </p>
+                    <button onclick="selectService('Business Supply Enquiry')">
+                        Make an Enquiry
+                    </button>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🤝</div>
+                    <h3>Partnership Opportunities</h3>
+                    <p>
+                        Contact PETROVEX about possible commercial
+                        partnerships and collaborations.
+                    </p>
+                    <button onclick="selectService('Partnership Opportunity')">
+                        Make an Enquiry
+                    </button>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section request-section" id="request">
+            <div class="section-heading">
+                <span>CUSTOMER SERVICES</span>
+                <h2>Submit a PETROVEX Enquiry</h2>
+                <p>
+                    Tell us what you would like to discuss.
+                    Our team can review your enquiry when operations
+                    and staffing are established.
+                </p>
+            </div>
+
+            <form id="petrovexForm">
+
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <input
+                        type="text"
+                        id="fullName"
+                        name="fullName"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="serviceType">Enquiry Type</label>
+                    <select id="serviceType" name="serviceType" required>
+                        <option value="">Select an enquiry type</option>
+                        <option>Petroleum Enquiry</option>
+                        <option>Energy Solutions</option>
+                        <option>Business Supply Enquiry</option>
+                        <option>Partnership Opportunity</option>
+                        <option>General Enquiry</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter enquiry subject"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Enquiry Details</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Describe your enquiry..."
+                        required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Submit Enquiry
+                </button>
+
+                <p id="formMessage" class="form-message" role="status"></p>
+
+                <p class="notice">
+                    Submitting this form does not create a purchase,
+                    supply contract or confirmed service booking.
+                </p>
+
+            </form>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="section-heading">
+                <span>CONTACT</span>
+                <h2>Connect With PETROVEX</h2>
+                <p>
+                    For business enquiries, use the enquiry form above.
+                    Contact details will be published when officially
+                    established.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>PETROVEX</h3>
+        <p>A subsidiary of THEO GROUP</p>
+        <p>Building Tomorrow, Today.</p>
+        <p>© <span id="year"></span> THEO GROUP. All rights reserved.</p>
+    </footer>
+
+    <script src="petrovex.js"></script>
+
+</body>
+</html> <link rel="stylesheet" href="petrovex.css">

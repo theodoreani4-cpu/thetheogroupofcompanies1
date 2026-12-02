@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | THEO GROUP</title>
+
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <!-- THEO GROUP BRAND -->
+        <div class="login-brand">
+
+            <div class="brand-logo">TG</div>
+
+            <h1>THEO GROUP</h1>
+
+            <p>Building Tomorrow, Today.</p>
+
+        </div>
+
+
+        <!-- LOGIN CARD -->
+        <section class="login-card">
+
+            <div class="login-heading">
+
+                <span>WELCOME BACK</span>
+
+                <h2>Login to Your Account</h2>
+
+                <p>
+                    Access your personal THEO GROUP dashboard.
+                </p>
+
+            </div>
+
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm">
+
+                <!-- EMAIL -->
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PASSWORD -->
+                <div class="form-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- PASSWORD OPTIONS -->
+                <div class="login-options">
+
+                    <label>
+                        <input
+                            type="checkbox"
+                            id="showPassword"
+                        >
+                        Show password
+                    </label>
+
+                    <a href="forgot-password.html">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+
+                <!-- LOGIN BUTTON -->
+                <button
+                    type="submit"
+                    id="loginButton"
+                >
+                    Login
+                </button>
+
+
+                <!-- STATUS MESSAGE -->
+                <p
+                    id="loginMessage"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+
+            <!-- REGISTRATION LINK -->
+            <div class="login-footer">
+
+                <p>
+                    Don't have an account?
+
+                    <a href="register.html">
+                        Create Account
+                    </a>
+                </p>
+
+                <a href="index.html" class="back-home">
+                    Back to Homepage
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+
+            &copy;
+            <span id="currentYear"></span>
+            THEO GROUP. All rights reserved.
+
+        </footer>
+
+    </main>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,452 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | THEO GROUP</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-brand">
+
+                <div class="brand-logo">TG</div>
+
+                <div>
+                    <h2>THEO GROUP</h2>
+                    <p>Building Tomorrow, Today.</p>
+                </div>
+
+            </div>
+
+
+            <!-- USER INFORMATION -->
+            <div class="sidebar-user">
+
+                <div class="user-avatar" id="userAvatar">
+                    TG
+                </div>
+
+                <div class="user-details">
+
+                    <h3 id="userName">Loading...</h3>
+
+                    <p id="userRole">Checking account...</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- NAVIGATION -->
+            <nav class="sidebar-navigation">
+
+                <p class="nav-heading">MAIN MENU</p>
+
+                <a href="#overview" class="nav-link active" data-section="overview">
+                    <span>▦</span>
+                    Overview
+                </a>
+
+                <a href="#profile" class="nav-link" data-section="profile">
+                    <span>👤</span>
+                    My Profile
+                </a>
+
+                <a href="#accounts" class="nav-link" data-section="accounts">
+                    <span>▤</span>
+                    Accounts
+                </a>
+
+                <a href="#notifications" class="nav-link" data-section="notifications">
+                    <span>🔔</span>
+                    Notifications
+                </a>
+
+                <a href="#services" class="nav-link" data-section="services">
+                    <span>◈</span>
+                    Services
+                </a>
+
+                <a href="#applications" class="nav-link" data-section="applications">
+                    <span>📄</span>
+                    My Applications
+                </a>
+
+                <a href="#support" class="nav-link" data-section="support">
+                    <span>✉</span>
+                    Support
+                </a>
+
+                <!-- THEO GROUP SUBSIDIARIES -->
+                <p class="nav-heading">OUR COMPANIES</p>
+
+                <a href="petrovex.html" class="nav-link">
+                    <span>⛽</span>
+                    PETROVEX
+                </a>
+
+                <a href="theonex.html" class="nav-link">
+                    <span>💻</span>
+                    THEONEX
+                </a>
+
+                <a href="vant-home.html" class="nav-link">
+                    <span>🏢</span>
+                    THEO VANT
+                </a>
+
+
+                <!-- ADMIN MENU -->
+                <div id="adminNavigation" hidden>
+
+                    <p class="nav-heading">ADMINISTRATION</p>
+
+                    <a href="#users" class="nav-link" data-section="users">
+                        <span>👥</span>
+                        Users Management
+                    </a>
+
+                    <a href="#reports" class="nav-link" data-section="reports">
+                        <span>📊</span>
+                        Reports
+                    </a>
+
+                    <a href="#security" class="nav-link" data-section="security">
+                        <span>🔐</span>
+                        Security
+                    </a>
+
+                    <a href="#careers" class="nav-link" data-section="careers">
+                        <span>💼</span>
+                        Careers
+                    </a>
+
+                    <a href="#governance" class="nav-link" data-section="governance">
+                        <span>🏢</span>
+                        Governance
+                    </a>
+
+                    <a href="#management" class="nav-link" data-section="management">
+                        <span>⚙</span>
+                        Management
+                    </a>
+
+                    <a href="#audit" class="nav-link" data-section="audit">
+                        <span>📋</span>
+                        Audit Logs
+                    </a>
+
+                </div>
+
+            </nav>
+
+
+            <!-- SIDEBAR FOOTER -->
+            <div class="sidebar-footer">
+
+                <button id="logoutButton" class="logout-button">
+                    ↪ Logout
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+            <header class="topbar">
+
+                <button
+                    type="button"
+                    id="menuToggle"
+                    class="menu-toggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false"
+                >
+                    ☰
+                </button>
+
+                <div class="topbar-title">
+
+                    <h1>Dashboard</h1>
+
+                    <p id="portalTitle">THEO GROUP Portal</p>
+
+                </div>
+
+                <div class="topbar-actions">
+
+                    <button
+                        type="button"
+                        class="notification-button"
+                        id="notificationButton"
+                        aria-label="Notifications"
+                    >
+                        🔔
+                    </button>
+
+                    <div class="topbar-profile">
+
+                        <div class="small-avatar" id="topAvatar">
+                            TG
+                        </div>
+
+                        <span id="topUserName">User</span>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- PAGE CONTENT -->
+            <section class="content-area">
+
+                <div id="loadingMessage" class="status-message">
+                    Loading your THEO GROUP dashboard...
+                </div>
+
+                <div id="errorMessage" class="status-message error" hidden>
+                </div>
+
+
+                <!-- DYNAMIC PAGE HEADING -->
+                <div class="page-heading">
+
+                    <div>
+
+                        <h2 id="pageTitle">Overview</h2>
+
+                        <p id="pageDescription">
+                            Welcome to your THEO GROUP dashboard.
+                        </p>
+
+                    </div>
+
+                    <div class="page-date" id="currentDate"></div>
+
+                </div>
+
+
+                <!-- DASHBOARD SECTION -->
+                <section id="dashboardSection" hidden>
+
+                    <div class="welcome-banner">
+
+                        <div>
+
+                            <span>WELCOME TO THEO GROUP</span>
+
+                            <h2>
+                                Welcome back,
+                                <span id="welcomeName">User</span>
+                            </h2>
+
+                            <p>
+                                Manage your profile, access services and
+                                stay updated with THEO GROUP.
+                            </p>
+
+                        </div>
+
+                        <div class="welcome-logo">
+                            TG
+                        </div>
+
+                    </div>
+
+
+                    <!-- STATISTICS -->
+                    <div class="stats-grid">
+
+                        <article class="stat-card">
+
+                            <span class="stat-icon">👤</span>
+
+                            <p>Account Status</p>
+
+                            <h3 id="accountStatus">Loading...</h3>
+
+                        </article>
+
+
+                        <article class="stat-card">
+
+                            <span class="stat-icon">🔔</span>
+
+                            <p>Notifications</p>
+
+                            <h3 id="notificationCount">--</h3>
+
+                        </article>
+
+
+                        <article class="stat-card">
+
+                            <span class="stat-icon">📄</span>
+
+                            <p>Applications</p>
+
+                            <h3 id="applicationCount">--</h3>
+
+                        </article>
+
+
+                        <article class="stat-card">
+
+                            <span class="stat-icon">◈</span>
+
+                            <p>Available Services</p>
+
+                            <h3 id="serviceCount">--</h3>
+
+                        </article>
+
+                    </div>
+
+
+                    <!-- QUICK ACCESS -->
+                    <div class="dashboard-panel">
+
+                        <div class="panel-heading">
+
+                            <h3>Quick Access</h3>
+
+                            <p>Access your important dashboard sections.</p>
+
+                        </div>
+
+                        <div class="quick-access-grid">
+
+                            <button class="quick-card" data-section="profile">
+                                <span>👤</span>
+                                <strong>My Profile</strong>
+                                <small>Manage your information</small>
+                            </button>
+
+                            <button class="quick-card" data-section="services">
+                                <span>◈</span>
+                                <strong>Our Services</strong>
+                                <small>Explore available services</small>
+                            </button>
+
+                            <button class="quick-card" data-section="applications">
+                                <span>📄</span>
+                                <strong>Applications</strong>
+                                <small>View your applications</small>
+                            </button>
+
+                            <button class="quick-card" data-section="support">
+                                <span>✉</span>
+                                <strong>Customer Support</strong>
+                                <small>Contact our support team</small>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- COMPANY INFORMATION -->
+                    <div class="dashboard-panel">
+
+                        <div class="panel-heading">
+
+                            <h3>THEO GROUP Companies</h3>
+
+                            <p>
+                                Explore the companies within our group.
+                            </p>
+
+                        </div>
+
+                        <div class="company-grid">
+
+                            <article class="company-card">
+                                <h3>PETROVEX</h3>
+                                <p>
+                                    Energy and petroleum business.
+                                </p>
+                                <a href="petrovex.html">Open PETROVEX</a>
+                            </article>
+
+                            <article class="company-card">
+                                <h3>THEONEX</h3>
+                                <p>
+                                    Technology and digital innovation.
+                                </p>
+                                <a href="theonex.html">Open THEONEX</a>
+                            </article>
+
+                            <article class="company-card">
+                                <h3>THEOVANT</h3>
+                                <p>
+                                    Business and enterprise services.
+                                </p>
+                             <a href="./vant-home.html" class="nav-link">
+    <span>🏢</span>THEO VANT </a>
+                            </article>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- DYNAMIC CONTENT -->
+                <section id="dynamicSection" hidden>
+
+                    <div class="dashboard-panel">
+
+                        <div id="sectionContent">
+
+                            <!-- JavaScript loads section content here -->
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    &copy; <span id="currentYear"></span>
+                    THEO GROUP. All rights reserved.
+                </p>
+
+                <p>Building Tomorrow, Today.</p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="dashboard.js"></script>
+
+</body>
+
+</html>
